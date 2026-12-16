@@ -22,7 +22,7 @@ Me interesa construir software claro, útil y confiable, desde el diseño de la 
 
 | PROYECTO | APORTE |
 | --- | --- |
-| **PhaseRSV** · privado | Backend para un negocio: integración de microservicios, creación de API, seguridad y QA. |
+| **PhaseRSV** · privado | APP full Stack para un negocio: integración de microservicios, creación de API, seguridad y QA. |
 | [**MinerIA** · público](https://github.com/DaewiLF/MinerIA) | Aplicación full stack con una red neuronal convolucional para detectar cobre en imágenes de muestras mineras. |
 
 ## HERRAMIENTAS EN CONTEXTO
